@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="sr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elektro M-Tek — Električne instalacije, klima i video nadzor | Kučevo, Požarevac, Petrovac</title>
+  <meta name="description" content="Elektro M-Tek — Milan Terzić. Profesionalne električne instalacije, ugradnja klima uređaja i video nadzora. Kučevo, Požarevac, Petrovac i okolina. Pozovite 069-390-1177." />
+  <meta name="theme-color" content="#0B1220" />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:title" content="Elektro M-Tek — Pouzdana električna rešenja" />
+  <meta property="og:description" content="Električne instalacije, klima uređaji i video nadzor. Kučevo, Požarevac, Petrovac i okolina." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="sr_RS" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="shortcut icon" href="logo.png" type="image/png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: {
+              950: '#070B14',
+              900: '#0B1220',
+              800: '#0F172A',
+              700: '#142036',
+              600: '#1E2C46',
+            },
+            gold: {
+              50:  '#EBF5FC',
+              100: '#D2E8F5',
+              200: '#A6D1EB',
+              300: '#7ABAE0',
+              400: '#57A4D6',
+              500: '#3D8AB8',
+              600: '#2E6F96',
+              700: '#225574',
+            },
+            steel: {
+              100: '#E6ECF5',
+              200: '#C5CFE0',
+              300: '#9BA8BF',
+              400: '#6E7C95',
+              500: '#4F5C73',
+            },
+          },
+          fontFamily: {
+            sans: ['Manrope', 'system-ui', 'sans-serif'],
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+          },
+          boxShadow: {
+            'gold-glow': '0 10px 40px -10px rgba(87, 164, 214, 0.45)',
+            'card': '0 1px 0 0 rgba(255,255,255,0.04) inset, 0 20px 40px -20px rgba(0,0,0,0.6)',
+          },
+          backgroundImage: {
+            'grid-faint': "linear-gradient(rgba(155,168,191,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(155,168,191,0.06) 1px, transparent 1px)",
+            'radial-gold': 'radial-gradient(circle at 30% 20%, rgba(87,164,214,0.20), transparent 55%)',
+            'radial-blue': 'radial-gradient(circle at 80% 70%, rgba(59,130,246,0.18), transparent 55%)',
+          },
+          animation: {
+            'pulse-soft': 'pulseSoft 3.2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'float': 'float 8s ease-in-out infinite',
+            'spark': 'spark 2.4s ease-in-out infinite',
+          },
+          keyframes: {
+            pulseSoft: { '0%,100%': { opacity: '0.55' }, '50%': { opacity: '1' } },
+            float:     { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } },
+            spark:     { '0%,100%': { opacity: '0.2', transform: 'scale(0.95)' }, '50%': { opacity: '1', transform: 'scale(1.05)' } },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { -webkit-tap-highlight-color: transparent; }
+    body { font-feature-settings: "ss01","cv11"; }
+    .text-balance { text-wrap: balance; }
+    .text-pretty  { text-wrap: pretty; }
+
+    /* Subtle noise overlay for premium feel */
+    .noise::before{
+      content:""; position:absolute; inset:0; pointer-events:none; opacity:.04; mix-blend-mode:overlay;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.6'/></svg>");
+    }
+
+    /* Gold underline for nav */
+    .nav-link { position: relative; }
+    .nav-link::after{
+      content:""; position:absolute; left:0; right:0; bottom:-6px; height:2px;
+      background: linear-gradient(90deg, transparent, #57A4D6, transparent);
+      transform: scaleX(0); transform-origin:center; transition: transform 240ms cubic-bezier(0.22,1,0.36,1);
+    }
+    .nav-link:hover::after, .nav-link:focus-visible::after { transform: scaleX(1); }
+
+    /* Reveal on scroll */
+    .reveal { opacity:0; transform: translateY(16px); transition: opacity 600ms cubic-bezier(0.22,1,0.36,1), transform 600ms cubic-bezier(0.22,1,0.36,1); }
+    .reveal.in { opacity:1; transform: translateY(0); }
+
+    /* Form helpers */
+    .field input, .field textarea, .field select {
+      background-color: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: #E6ECF5;
+      transition: border-color 200ms, background-color 200ms, box-shadow 200ms;
+    }
+    .field input:focus, .field textarea:focus, .field select:focus {
+      outline: none;
+      border-color: #57A4D6;
+      box-shadow: 0 0 0 4px rgba(87,164,214,0.22);
+      background-color: rgba(87,164,214,0.05);
+    }
+    .field.invalid input, .field.invalid textarea, .field.invalid select { border-color: #F87171; }
+    .field .err { display:none; }
+    .field.invalid .err { display:block; }
+
+    /* Skip link */
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px;
+      background: #57A4D6; color: #0B1220; padding: 8px 12px; border-radius: 8px; font-weight: 700;
+    }
+    .skip-link:focus { left: 12px; z-index: 100; }
+
+    /* === Pricing card hover animations === */
+    .card-anim { transform: translateZ(0); }
+    .card-anim .anim-layer {
+      position: absolute; inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 280ms ease-out;
+      border-radius: inherit;
+      overflow: hidden;
+    }
+    .card-anim:hover .anim-layer { opacity: 1; }
+
+    /* Electric — pulsing light from above + glow halo */
+    .card-anim-electric:hover {
+      animation: cardElectricPulse 1.4s ease-in-out infinite;
+    }
+    @keyframes cardElectricPulse {
+      0%, 100% {
+        box-shadow:
+          0 1px 0 0 rgba(255,255,255,0.04) inset,
+          0 20px 40px -20px rgba(0,0,0,0.6),
+          0 0 0 0 rgba(87,164,214,0);
+      }
+      50% {
+        box-shadow:
+          0 1px 0 0 rgba(255,255,255,0.10) inset,
+          0 24px 48px -24px rgba(0,0,0,0.7),
+          0 0 32px -2px rgba(87,164,214,0.5);
+      }
+    }
+    .card-anim-electric .anim-layer {
+      background:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(87,164,214,0.28) 0%, transparent 60%),
+        radial-gradient(circle at 50% 35%, rgba(87,164,214,0.08) 0%, transparent 70%);
+      animation: lightFlicker 1.4s ease-in-out infinite;
+    }
+    @keyframes lightFlicker {
+      0%, 100% { opacity: 0.55; }
+      18% { opacity: 1; }
+      32% { opacity: 0.4; }
+      48% { opacity: 0.95; }
+      62% { opacity: 0.6; }
+      78% { opacity: 1; }
+    }
+
+    /* Klima — snowfall particles */
+    .snow {
+      position: absolute;
+      top: -14px;
+      width: var(--s, 3px);
+      height: var(--s, 3px);
+      background: #EAF1FA;
+      border-radius: 50%;
+      box-shadow: 0 0 6px rgba(122,186,224,0.65);
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+    .card-anim-klima:hover .snow {
+      animation: snowfall var(--dur, 3s) linear var(--d, 0s) infinite;
+    }
+    @keyframes snowfall {
+      0%   { transform: translate3d(0, 0, 0); opacity: 0; }
+      8%   { opacity: 0.95; }
+      92%  { opacity: 0.95; }
+      100% { transform: translate3d(var(--drift, 0px), 640px, 0); opacity: 0; }
+    }
+
+    /* Video — camera viewfinder brackets + scanline */
+    .focus-bracket {
+      position: absolute;
+      width: 26px; height: 26px;
+      border: 2px solid rgba(87,164,214,0.78);
+      opacity: 0;
+      transition: opacity 320ms cubic-bezier(0.22,1,0.36,1), transform 320ms cubic-bezier(0.22,1,0.36,1);
+    }
+    .focus-bracket.tl { top: 12px; left: 12px;  border-right: 0; border-bottom: 0; transform: translate(-14px,-14px) scale(0.7); }
+    .focus-bracket.tr { top: 12px; right: 12px; border-left: 0;  border-bottom: 0; transform: translate(14px,-14px)  scale(0.7); }
+    .focus-bracket.bl { bottom: 12px; left: 12px;  border-right: 0; border-top: 0; transform: translate(-14px,14px) scale(0.7); }
+    .focus-bracket.br { bottom: 12px; right: 12px; border-left: 0;  border-top: 0; transform: translate(14px,14px)  scale(0.7); }
+    .card-anim-video:hover .focus-bracket { opacity: 1; transform: translate(0,0) scale(1); }
+
+    .focus-scanline {
+      position: absolute;
+      left: 0; right: 0;
+      top: 0; height: 2px;
+      background: linear-gradient(90deg, transparent, rgba(87,164,214,0.9), transparent);
+      box-shadow: 0 0 12px rgba(87,164,214,0.5);
+      opacity: 0;
+    }
+    .card-anim-video:hover .focus-scanline {
+      animation: scanLineDown 2.2s cubic-bezier(0.55,0,0.45,1) infinite;
+    }
+    @keyframes scanLineDown {
+      0%   { top: 0%; opacity: 0; }
+      8%   { opacity: 1; }
+      92%  { opacity: 1; }
+      100% { top: calc(100% - 2px); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+    }
+  </style>
+</head>
+
+<body class="bg-ink-950 text-steel-100 font-sans antialiased selection:bg-gold-400 selection:text-ink-950">
+
+  <a href="#main" class="skip-link">Preskoči na sadržaj</a>
+
+  <!-- ============== NAV ============== -->
+  <header class="fixed top-0 inset-x-0 z-40 backdrop-blur-md bg-ink-950/70 border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group" aria-label="Elektro M-Tek — početna">
+        <span class="relative inline-flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-ink-700 to-ink-900 ring-1 ring-white/10 shadow-card">
+          <svg viewBox="0 0 24 24" class="h-5 w-5 text-gold-400" fill="currentColor" aria-hidden="true">
+            <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
+          </svg>
+        </span>
+        <span class="leading-tight">
+          <span class="block text-[15px] font-extrabold tracking-tight text-white">Elektro M-Tek</span>
+          <span class="block text-[11px] uppercase tracking-[0.18em] text-gold-300">Milan Terzić</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-9 text-sm font-medium text-steel-200" aria-label="Glavna navigacija">
+        <a href="#usluge"    class="nav-link hover:text-white">Usluge</a>
+        <a href="#zasto-mi"  class="nav-link hover:text-white">Zašto mi</a>
+        <a href="#proces"    class="nav-link hover:text-white">Kako radimo</a>
+        <a href="#cene" class="nav-link hover:text-white">Cene</a>
+        <a href="#kontakt"   class="nav-link hover:text-white">Kontakt</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="tel:+381693901177"
+           class="hidden sm:inline-flex items-center gap-2 rounded-full bg-gold-400 px-4 py-2.5 text-sm font-bold text-ink-950 hover:bg-gold-300 active:bg-gold-500 transition-colors duration-200 shadow-gold-glow"
+           aria-label="Pozovite Elektro M-Tek na 069 390 1177">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+          </svg>
+          069 390 1177
+        </a>
+        <button id="navToggle" type="button" class="lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-lg ring-1 ring-white/10 hover:bg-white/5" aria-label="Otvori meni" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-white/5 bg-ink-900/95 backdrop-blur-md">
+      <nav class="px-4 py-3 flex flex-col gap-1 text-base" aria-label="Mobilna navigacija">
+        <a href="#usluge"    class="px-3 py-3 rounded-lg hover:bg-white/5">Usluge</a>
+        <a href="#zasto-mi"  class="px-3 py-3 rounded-lg hover:bg-white/5">Zašto mi</a>
+        <a href="#proces"    class="px-3 py-3 rounded-lg hover:bg-white/5">Kako radimo</a>
+        <a href="#cene" class="px-3 py-3 rounded-lg hover:bg-white/5">Cene</a>
+        <a href="#kontakt"   class="px-3 py-3 rounded-lg hover:bg-white/5">Kontakt</a>
+        <a href="tel:+381693901177" class="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-4 py-3 font-bold text-ink-950">
+          Pozovi: 069 390 1177
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============== HERO ============== -->
+    <section class="relative overflow-hidden pt-28 lg:pt-32 pb-20 lg:pb-28 noise">
+      <div aria-hidden="true" class="absolute inset-0 bg-grid-faint [background-size:48px_48px] opacity-60"></div>
+      <div aria-hidden="true" class="absolute inset-0 bg-radial-gold"></div>
+      <div aria-hidden="true" class="absolute inset-0 bg-radial-blue"></div>
+
+      <!-- Decorative SVG: power lines arc (top right) -->
+      <svg aria-hidden="true" class="hidden md:block absolute -top-10 -right-16 w-[520px] opacity-20" viewBox="0 0 600 400" fill="none">
+        <defs>
+          <linearGradient id="wireGrad" x1="0" x2="1">
+            <stop offset="0" stop-color="#57A4D6" stop-opacity="0"/>
+            <stop offset=".5" stop-color="#57A4D6" stop-opacity=".7"/>
+            <stop offset="1" stop-color="#57A4D6" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path d="M0 80 C 150 200, 350 200, 600 80" stroke="url(#wireGrad)" stroke-width="1.5"/>
+        <path d="M0 130 C 150 250, 350 250, 600 130" stroke="url(#wireGrad)" stroke-width="1.5"/>
+        <path d="M0 180 C 150 300, 350 300, 600 180" stroke="url(#wireGrad)" stroke-width="1.5"/>
+        <g stroke="#9BA8BF" stroke-width="1.2" stroke-linecap="round" stroke-opacity=".7">
+          <path d="M300 380 L300 60"/>
+          <path d="M260 100 L340 100"/>
+          <path d="M255 140 L345 140"/>
+          <path d="M250 180 L350 180"/>
+          <path d="M280 100 L300 60 L320 100"/>
+        </g>
+      </svg>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+
+        <div class="lg:col-span-7 reveal">
+          <span class="inline-flex items-center gap-2 rounded-full border border-gold-400/30 bg-gold-400/5 px-3 py-1.5 text-xs font-semibold text-gold-300 uppercase tracking-[0.16em]">
+            <span class="h-1.5 w-1.5 rounded-full bg-gold-400 animate-pulse-soft"></span>
+            Sertifikovan električar · od 2010.
+          </span>
+
+          <h1 class="mt-6 font-display text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-[1.05] tracking-tight text-white text-balance">
+            Struja, klima i sigurnost —
+            <span class="relative inline-block">
+              <span class="bg-gradient-to-r from-gold-300 via-gold-400 to-gold-200 bg-clip-text text-transparent">urađeno kako treba.</span>
+              <svg aria-hidden="true" class="absolute -bottom-2 left-0 w-full" height="10" viewBox="0 0 300 10" preserveAspectRatio="none">
+                <path d="M2 7 C 80 1, 160 9, 298 4" stroke="#57A4D6" stroke-width="2" stroke-linecap="round" fill="none" opacity=".7"/>
+              </svg>
+            </span>
+          </h1>
+
+          <p class="mt-6 max-w-2xl text-lg sm:text-xl text-steel-200 leading-relaxed text-pretty">
+            Električne instalacije, klima i video nadzor u <span class="text-gold-300 font-semibold">Kučevu, Požarevcu, Petrovcu i okolini</span> — tačno, čisto, sa garancijom.
+          </p>
+
+          <div class="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <a href="tel:+381693901177"
+               class="group inline-flex items-center justify-center gap-3 rounded-full bg-gold-400 px-7 py-4 text-base font-bold text-ink-950 hover:bg-gold-300 active:bg-gold-500 transition-colors duration-200 shadow-gold-glow"
+               aria-label="Pozovite odmah na 069 390 1177">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 transition-transform group-hover:rotate-[-8deg]" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+              </svg>
+              Pozovi: 069 390 1177
+            </a>
+            <a href="#kontakt"
+               class="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-7 py-4 text-base font-semibold text-white hover:bg-white/10 transition-colors duration-200">
+              Zatraži besplatnu procenu
+              <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+
+          <dl class="mt-10 grid grid-cols-3 gap-4 sm:gap-8 max-w-xl border-t border-white/10 pt-6">
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-steel-400">Iskustvo</dt>
+              <dd class="mt-1 font-display text-2xl sm:text-3xl font-bold text-white tabular-nums">14+ <span class="text-gold-400">god.</span></dd>
+            </div>
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-steel-400">Realizovano</dt>
+              <dd class="mt-1 font-display text-2xl sm:text-3xl font-bold text-white tabular-nums">500+ <span class="text-gold-400">objekata</span></dd>
+            </div>
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-steel-400">Garancija</dt>
+              <dd class="mt-1 font-display text-2xl sm:text-3xl font-bold text-white">Na rad <span class="text-gold-400">i delove</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Hero Visual -->
+        <div class="lg:col-span-5 reveal" style="transition-delay:120ms">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <div aria-hidden="true" class="absolute -inset-6 bg-gold-400/10 blur-3xl rounded-[3rem]"></div>
+
+            <div class="relative rounded-3xl border border-white/10 bg-gradient-to-br from-ink-800/80 to-ink-900/80 p-6 sm:p-8 shadow-card backdrop-blur">
+              <svg viewBox="0 0 480 420" class="w-full h-auto" role="img" aria-labelledby="heroArtTitle heroArtDesc">
+                <title id="heroArtTitle">Ilustracija: električna instalacija, klima i kamera nadzora</title>
+                <desc id="heroArtDesc">Minimalistička ilustracija sa kućom, munjom, klima uređajem i kamerom video nadzora — povezani strujnim kolom.</desc>
+
+                <defs>
+                  <linearGradient id="boltG" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0"  stop-color="#7ABAE0"/>
+                    <stop offset="1"  stop-color="#2E6F96"/>
+                  </linearGradient>
+                  <linearGradient id="houseG" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#1E2C46"/>
+                    <stop offset="1" stop-color="#0F172A"/>
+                  </linearGradient>
+                  <radialGradient id="ringG" cx="50%" cy="50%" r="50%">
+                    <stop offset="0" stop-color="#57A4D6" stop-opacity=".0"/>
+                    <stop offset=".75" stop-color="#57A4D6" stop-opacity=".0"/>
+                    <stop offset="1" stop-color="#57A4D6" stop-opacity=".55"/>
+                  </radialGradient>
+                </defs>
+
+                <circle cx="240" cy="210" r="180" fill="none" stroke="#9BA8BF" stroke-opacity=".08" />
+                <circle cx="240" cy="210" r="140" fill="none" stroke="#9BA8BF" stroke-opacity=".10" />
+                <circle cx="240" cy="210" r="180" fill="url(#ringG)" />
+
+                <g stroke="#57A4D6" stroke-opacity=".5" stroke-width="1.5" fill="none" stroke-linecap="round">
+                  <path d="M30 350 H 130 V 300 H 200"/>
+                  <path d="M450 70 H 360 V 110 H 300"/>
+                  <path d="M40 90 H 110 V 140 H 170"/>
+                </g>
+                <g fill="#57A4D6">
+                  <circle cx="30" cy="350" r="3"/>
+                  <circle cx="450" cy="70" r="3"/>
+                  <circle cx="40" cy="90" r="3"/>
+                </g>
+
+                <!-- House body -->
+                <g transform="translate(0,-44)">
+                  <path d="M120 240 L240 150 L360 240 V 350 H 120 Z" fill="url(#houseG)" stroke="#9BA8BF" stroke-opacity=".25"/>
+                  <path d="M120 240 L240 150 L360 240" fill="none" stroke="#57A4D6" stroke-opacity=".55" stroke-width="2"/>
+                  <rect x="222" y="280" width="36" height="70" rx="4" fill="#0B1220" stroke="#57A4D6" stroke-opacity=".5"/>
+                  <circle cx="250" cy="316" r="1.6" fill="#57A4D6"/>
+                  <rect x="150" y="260" width="44" height="36" rx="3" fill="#0B1220" stroke="#9BA8BF" stroke-opacity=".25"/>
+                  <rect x="286" y="260" width="44" height="36" rx="3" fill="#0B1220" stroke="#9BA8BF" stroke-opacity=".25"/>
+                  <path d="M172 260 V 296 M150 278 H 194" stroke="#9BA8BF" stroke-opacity=".25"/>
+                  <path d="M308 260 V 296 M286 278 H 330" stroke="#9BA8BF" stroke-opacity=".25"/>
+                  <!-- AC unit -->
+                  <g transform="translate(298,210)">
+                    <rect x="0" y="0" width="50" height="18" rx="3" fill="#142036" stroke="#57A4D6" stroke-opacity=".6"/>
+                    <path d="M4 9 H 46 M4 13 H 46" stroke="#9BA8BF" stroke-opacity=".5"/>
+                    <g stroke="#57A4D6" stroke-opacity=".7" fill="none" stroke-linecap="round">
+                      <path d="M8 26 q 6 6 12 0" />
+                      <path d="M22 28 q 6 6 12 0" />
+                      <path d="M36 26 q 6 6 12 0" />
+                    </g>
+                  </g>
+                  <!-- CCTV camera -->
+                  <g transform="translate(140,206)">
+                    <path d="M0 0 H 26 V 10 H 22 L 30 14 V 6 L 22 10" fill="#142036" stroke="#57A4D6" stroke-opacity=".7"/>
+                    <circle cx="22" cy="5" r="2" fill="#57A4D6"/>
+                    <path d="M30 6 L 70 -6 L 70 22 L 30 14 Z" fill="#57A4D6" fill-opacity=".10" stroke="#57A4D6" stroke-opacity=".35"/>
+                  </g>
+                </g>
+
+                <!-- Floating bolt badge -->
+                <g transform="translate(330,40)">
+                  <circle cx="40" cy="40" r="46" fill="#0B1220" stroke="#57A4D6" stroke-opacity=".4"/>
+                  <path d="M44 14 L 24 48 H 40 L 36 70 L 58 34 H 42 Z" fill="url(#boltG)"/>
+                </g>
+
+                <!-- Sparkles -->
+                <g fill="#57A4D6">
+                  <circle cx="80" cy="180" r="2" class="animate-spark"/>
+                  <circle cx="410" cy="270" r="2" class="animate-spark" style="animation-delay:.6s"/>
+                  <circle cx="240" cy="100" r="2" class="animate-spark" style="animation-delay:1.2s"/>
+                </g>
+              </svg>
+
+              <div class="mt-6 flex flex-wrap gap-2 text-xs">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-white/5 px-3 py-1.5 ring-1 ring-white/10 text-steel-200">
+                  <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span> Dolazak istog dana
+                </span>
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-white/5 px-3 py-1.5 ring-1 ring-white/10 text-steel-200">
+                  <span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span> Fiksna ponuda
+                </span>
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-white/5 px-3 py-1.5 ring-1 ring-white/10 text-steel-200">
+                  <span class="h-1.5 w-1.5 rounded-full bg-sky-400"></span> Bez skrivenih troškova
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== AREA STRIP ============== -->
+    <section aria-label="Područje delovanja" class="relative border-y border-white/5 bg-ink-900/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center gap-4 md:gap-8 justify-between">
+        <p class="text-xs uppercase tracking-[0.22em] text-steel-400">Servisiramo područje</p>
+        <ul class="flex flex-wrap items-center gap-x-8 gap-y-3 justify-center text-steel-200 font-medium">
+          <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span> Kučevo</li>
+          <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span> Požarevac</li>
+          <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span> Petrovac na Mlavi</li>
+          <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span> Veliko Gradište</li>
+          <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span> Žagubica</li>
+          <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span> Golubac</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============== USLUGE ============== -->
+    <section id="usluge" class="relative py-20 lg:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl reveal">
+          <span class="text-xs uppercase tracking-[0.22em] text-gold-300 font-semibold">Naše usluge</span>
+          <h2 class="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white text-balance">
+            Tri specijalnosti, jedna adresa za <span class="text-gold-400">pouzdanost</span>.
+          </h2>
+          <p class="mt-4 text-lg text-steel-200 text-pretty">
+            Sve radove izvodimo lično — originalni materijali, pisana garancija, bez podizvođača.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+          <article class="card-anim card-anim-electric group reveal relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-ink-800/80 to-ink-900/80 p-7 hover:border-gold-400/40 transition-colors duration-300 shadow-card">
+            <div class="anim-layer" aria-hidden="true"></div>
+            <div aria-hidden="true" class="absolute -top-10 -right-10 h-40 w-40 rounded-full bg-gold-400/5 blur-2xl group-hover:bg-gold-400/15 transition-colors duration-300"></div>
+
+            <svg viewBox="0 0 80 80" class="h-14 w-14 text-gold-400" aria-hidden="true">
+              <rect x="10" y="10" width="60" height="60" rx="14" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="30" cy="34" r="3" fill="currentColor"/>
+              <circle cx="50" cy="34" r="3" fill="currentColor"/>
+              <path d="M30 50 H 50" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              <path d="M40 18 L 34 30 H 40 L 36 42 L 48 28 H 42 Z" fill="currentColor" opacity=".25"/>
+            </svg>
+
+            <h3 class="mt-5 font-display text-2xl font-bold text-white">Električne instalacije</h3>
+            <p class="mt-2 text-steel-200 leading-relaxed">
+              Izrada i rekonstrukcija instalacija u svim vrstama objekata — od razvodne table do poslednje utičnice.
+            </p>
+            <ul class="mt-5 space-y-2.5 text-sm text-steel-200">
+              <li class="flex gap-2.5"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Razvodne table i osigurači</li>
+              <li class="flex gap-2.5"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Utičnice, prekidači, rasveta</li>
+              <li class="flex gap-2.5"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Uzemljenje i gromobran</li>
+              <li class="flex gap-2.5"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Hitne intervencije i kvarovi</li>
+            </ul>
+            <a href="#kontakt" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-300 hover:text-gold-200">
+              Zakaži procenu
+              <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="card-anim card-anim-klima group reveal relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-ink-800/80 to-ink-900/80 p-7 hover:border-gold-400/40 transition-colors duration-300 shadow-card" style="transition-delay:80ms">
+            <div class="anim-layer" aria-hidden="true">
+              <span class="snow" style="left:6%;  --s:2px; --d:0s;    --dur:3.4s; --drift:6px"></span>
+              <span class="snow" style="left:13%; --s:3px; --d:1.2s;  --dur:2.6s; --drift:-4px"></span>
+              <span class="snow" style="left:21%; --s:2px; --d:0.4s;  --dur:3.6s; --drift:8px"></span>
+              <span class="snow" style="left:30%; --s:3px; --d:1.8s;  --dur:2.4s; --drift:-6px"></span>
+              <span class="snow" style="left:38%; --s:2px; --d:0.8s;  --dur:3.2s; --drift:4px"></span>
+              <span class="snow" style="left:47%; --s:3px; --d:2.0s;  --dur:2.8s; --drift:-3px"></span>
+              <span class="snow" style="left:54%; --s:2px; --d:0.6s;  --dur:3.4s; --drift:5px"></span>
+              <span class="snow" style="left:62%; --s:3px; --d:1.4s;  --dur:2.6s; --drift:-7px"></span>
+              <span class="snow" style="left:70%; --s:2px; --d:0.2s;  --dur:3.0s; --drift:6px"></span>
+              <span class="snow" style="left:78%; --s:3px; --d:1.6s;  --dur:2.4s; --drift:-5px"></span>
+              <span class="snow" style="left:86%; --s:2px; --d:0.9s;  --dur:3.2s; --drift:4px"></span>
+              <span class="snow" style="left:93%; --s:3px; --d:2.2s;  --dur:2.8s; --drift:-3px"></span>
+            </div>
+            <div aria-hidden="true" class="absolute -top-10 -right-10 h-40 w-40 rounded-full bg-sky-400/5 blur-2xl group-hover:bg-sky-400/15 transition-colors duration-300"></div>
+
+            <svg viewBox="0 0 80 80" class="h-14 w-14 text-gold-400" aria-hidden="true">
+              <rect x="10" y="20" width="60" height="26" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M16 30 H 64 M16 36 H 64" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+              <g stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none">
+                <path d="M22 56 q 8 8 16 0"/>
+                <path d="M40 60 q 8 8 16 0"/>
+                <path d="M30 64 q 8 8 16 0"/>
+              </g>
+            </svg>
+
+            <h3 class="mt-5 font-display text-2xl font-bold text-white">Klima uređaji</h3>
+            <p class="mt-2 text-steel-200 leading-relaxed">
+              Ugradnja, servis i čišćenje klima uređaja svih brendova — tiha i ekonomična rashlada sa garancijom.
+            </p>
+            <ul class="mt-5 space-y-2.5 text-sm text-steel-200">
+              <li class="flex gap-2.5"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Ugradnja i puštanje u rad</li>
+              <li class="flex gap-2.5"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Sezonsko servisiranje i čišćenje</li>
+              <li class="flex gap-2.5"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Dopuna freona i detekcija curenja</li>
+              <li class="flex gap-2.5"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Inverter i multi-split sistemi</li>
+            </ul>
+            <a href="#kontakt" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-300 hover:text-gold-200">
+              Pošalji upit
+              <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="card-anim card-anim-video group reveal relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-ink-800/80 to-ink-900/80 p-7 hover:border-gold-400/40 transition-colors duration-300 shadow-card" style="transition-delay:160ms">
+            <div class="anim-layer" aria-hidden="true">
+              <span class="focus-bracket tl"></span>
+              <span class="focus-bracket tr"></span>
+              <span class="focus-bracket bl"></span>
+              <span class="focus-bracket br"></span>
+              <span class="focus-scanline"></span>
+            </div>
+            <div aria-hidden="true" class="absolute -top-10 -right-10 h-40 w-40 rounded-full bg-emerald-400/5 blur-2xl group-hover:bg-emerald-400/15 transition-colors duration-300"></div>
+
+            <svg viewBox="0 0 80 80" class="h-14 w-14 text-gold-400" aria-hidden="true">
+              <rect x="14" y="28" width="38" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M52 34 L 64 28 V 48 L 52 42 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="22" cy="38" r="3" fill="currentColor"/>
+              <path d="M14 48 L 14 58" stroke="currentColor" stroke-width="2"/>
+              <path d="M10 58 H 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M52 38 L 74 28 L 74 48 Z" fill="currentColor" opacity=".18"/>
+            </svg>
+
+            <h3 class="mt-5 font-display text-2xl font-bold text-white">Video nadzor</h3>
+            <p class="mt-2 text-steel-200 leading-relaxed">
+              IP i AHD sistemi za kuće i firme — noćni vid, snimanje 24/7 i mobilni pristup.
+            </p>
+            <ul class="mt-5 space-y-2.5 text-sm text-steel-200">
+              <li class="flex gap-2.5"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> 4MP / 8MP kamere sa noćnim vidom</li>
+              <li class="flex gap-2.5"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> NVR/DVR sa snimanjem do 30 dana</li>
+              <li class="flex gap-2.5"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Mobilna aplikacija i daljinski pristup</li>
+              <li class="flex gap-2.5"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Detekcija pokreta i alarm</li>
+            </ul>
+            <a href="#kontakt" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-300 hover:text-gold-200">
+              Saznaj više
+              <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== ZAŠTO MI ============== -->
+    <section id="zasto-mi" class="relative py-20 lg:py-28 bg-ink-900/40 border-y border-white/5 overflow-hidden">
+      <svg aria-hidden="true" class="absolute inset-0 w-full h-full opacity-[0.07]" preserveAspectRatio="none" viewBox="0 0 1200 600">
+        <g stroke="#57A4D6" stroke-width="1" fill="none">
+          <path d="M0 80 H 200 V 160 H 380"/>
+          <path d="M1200 120 H 980 V 220 H 820"/>
+          <path d="M0 400 H 280 V 480 H 480"/>
+          <path d="M1200 480 H 920 V 380 H 760"/>
+        </g>
+        <g fill="#57A4D6">
+          <circle cx="200" cy="80" r="3"/><circle cx="380" cy="160" r="3"/>
+          <circle cx="980" cy="120" r="3"/><circle cx="820" cy="220" r="3"/>
+          <circle cx="280" cy="400" r="3"/><circle cx="480" cy="480" r="3"/>
+          <circle cx="920" cy="480" r="3"/><circle cx="760" cy="380" r="3"/>
+        </g>
+      </svg>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5 reveal">
+          <span class="text-xs uppercase tracking-[0.22em] text-gold-300 font-semibold">Zašto Elektro M-Tek</span>
+          <h2 class="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white text-balance">
+            Lokalno. Stručno. <span class="text-gold-400">Bez kompromisa.</span>
+          </h2>
+          <p class="mt-4 text-lg text-steel-200 text-pretty">
+            <strong class="text-white">Milan Terzić</strong> lično — 14+ godina iskustva i stotine zadovoljnih klijenata u Braničevskom okrugu.
+          </p>
+
+          <div class="mt-8 rounded-2xl border border-gold-400/20 bg-gold-400/5 p-6">
+            <p class="text-steel-100 italic leading-relaxed">
+              „Posao nije gotov dok sve ne radi besprekorno — godinama, bez glavobolje."
+            </p>
+            <div class="mt-4 flex items-center gap-3">
+              <div class="h-10 w-10 rounded-full bg-gradient-to-br from-gold-300 to-gold-500 grid place-items-center font-bold text-ink-950">MT</div>
+              <div>
+                <p class="font-semibold text-white text-sm">Milan Terzić</p>
+                <p class="text-xs text-steel-300">Vlasnik · Sertifikovan električar</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+          <li class="reveal group rounded-2xl border border-white/10 bg-ink-800/60 p-6 hover:border-gold-400/30 transition-colors">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-gold-400/10 ring-1 ring-gold-400/30">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-display text-xl font-bold text-white">Pisana garancija</h3>
+            <p class="mt-2 text-steel-200 leading-relaxed text-[15px]">Na rad i delove — ako nešto zatreba, rešavamo bez naplate.</p>
+          </li>
+          <li class="reveal group rounded-2xl border border-white/10 bg-ink-800/60 p-6 hover:border-gold-400/30 transition-colors" style="transition-delay:60ms">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-gold-400/10 ring-1 ring-gold-400/30">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-display text-xl font-bold text-white">Dolazak istog dana</h3>
+            <p class="mt-2 text-steel-200 leading-relaxed text-[15px]">Hitni izlazak u roku od nekoliko sati — celokupno područje u istom danu.</p>
+          </li>
+          <li class="reveal group rounded-2xl border border-white/10 bg-ink-800/60 p-6 hover:border-gold-400/30 transition-colors" style="transition-delay:120ms">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-gold-400/10 ring-1 ring-gold-400/30">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2 4 6v6c0 5 4 9 8 10 4-1 8-5 8-10V6l-8-4z"/><path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-display text-xl font-bold text-white">Originalni materijali</h3>
+            <p class="mt-2 text-steel-200 leading-relaxed text-[15px]">Samo provereni brendovi — Schrack, Schneider, Hikvision, Daikin, Gree.</p>
+          </li>
+          <li class="reveal group rounded-2xl border border-white/10 bg-ink-800/60 p-6 hover:border-gold-400/30 transition-colors" style="transition-delay:180ms">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-gold-400/10 ring-1 ring-gold-400/30">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M8 15h2"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-display text-xl font-bold text-white">Fiksna ponuda</h3>
+            <p class="mt-2 text-steel-200 leading-relaxed text-[15px]">Pisana cena pre radova — bez iznenađenja.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============== PROCES ============== -->
+    <section id="proces" class="relative py-20 lg:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl reveal">
+          <span class="text-xs uppercase tracking-[0.22em] text-gold-300 font-semibold">Kako radimo</span>
+          <h2 class="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white text-balance">
+            Od poziva do puštanja u rad — <span class="text-gold-400">četiri jasna koraka</span>.
+          </h2>
+        </div>
+
+        <ol class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          <li class="reveal relative rounded-2xl border border-white/10 bg-ink-800/60 p-6 pt-10">
+            <span class="absolute -top-4 left-6 inline-flex h-8 w-8 items-center justify-center rounded-full bg-gold-400 font-display font-bold text-ink-950 tabular-nums">1</span>
+            <h3 class="font-display text-lg font-bold text-white">Poziv ili upit</h3>
+            <p class="mt-2 text-sm text-steel-200 leading-relaxed">Poziv ili formular — dogovaramo termin obilaska.</p>
+          </li>
+          <li class="reveal relative rounded-2xl border border-white/10 bg-ink-800/60 p-6 pt-10" style="transition-delay:80ms">
+            <span class="absolute -top-4 left-6 inline-flex h-8 w-8 items-center justify-center rounded-full bg-gold-400 font-display font-bold text-ink-950 tabular-nums">2</span>
+            <h3 class="font-display text-lg font-bold text-white">Procena i ponuda</h3>
+            <p class="mt-2 text-sm text-steel-200 leading-relaxed">Besplatan uvid i fiksna pisana ponuda sa rokom i specifikacijom.</p>
+          </li>
+          <li class="reveal relative rounded-2xl border border-white/10 bg-ink-800/60 p-6 pt-10" style="transition-delay:160ms">
+            <span class="absolute -top-4 left-6 inline-flex h-8 w-8 items-center justify-center rounded-full bg-gold-400 font-display font-bold text-ink-950 tabular-nums">3</span>
+            <h3 class="font-display text-lg font-bold text-white">Izvođenje radova</h3>
+            <p class="mt-2 text-sm text-steel-200 leading-relaxed">Brzo i čisto — prostor ostavljamo uredniji nego što smo ga zatekli.</p>
+          </li>
+          <li class="reveal relative rounded-2xl border border-white/10 bg-ink-800/60 p-6 pt-10" style="transition-delay:240ms">
+            <span class="absolute -top-4 left-6 inline-flex h-8 w-8 items-center justify-center rounded-full bg-gold-400 font-display font-bold text-ink-950 tabular-nums">4</span>
+            <h3 class="font-display text-lg font-bold text-white">Predaja i garancija</h3>
+            <p class="mt-2 text-sm text-steel-200 leading-relaxed">Testiranje zajedno sa vama i predaja garantnog lista.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============== CENOVNIK ============== -->
+    <section id="cene" class="relative py-20 lg:py-28 bg-ink-900/40 border-y border-white/5 overflow-hidden">
+      <!-- Decorative circuit lines -->
+      <svg aria-hidden="true" class="absolute inset-0 w-full h-full opacity-[0.06]" preserveAspectRatio="none" viewBox="0 0 1200 700">
+        <g stroke="#57A4D6" stroke-width="1" fill="none">
+          <path d="M0 120 H 180 V 200 H 340"/>
+          <path d="M1200 80 H 1020 V 180 H 860"/>
+          <path d="M0 550 H 220 V 480 H 400"/>
+          <path d="M1200 600 H 980 V 520 H 800"/>
+        </g>
+        <g fill="#57A4D6">
+          <circle cx="180" cy="120" r="3"/><circle cx="340" cy="200" r="3"/>
+          <circle cx="1020" cy="80" r="3"/><circle cx="860" cy="180" r="3"/>
+          <circle cx="220" cy="550" r="3"/><circle cx="400" cy="480" r="3"/>
+          <circle cx="980" cy="600" r="3"/><circle cx="800" cy="520" r="3"/>
+        </g>
+      </svg>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Header -->
+        <div class="max-w-3xl reveal">
+          <span class="text-xs uppercase tracking-[0.22em] text-gold-300 font-semibold">Cenovnik</span>
+          <h2 class="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white text-balance">
+            Jasne cene, <span class="text-gold-400">bez iznenađenja</span>.
+          </h2>
+          <p class="mt-4 text-lg text-steel-200 text-pretty">
+            Orijentacione cene za standardne uslove. Za složenije projekte — besplatan uvid i fiksna ponuda.
+          </p>
+        </div>
+
+        <!-- Pricing cards -->
+        <div class="mt-12 grid gap-6 lg:grid-cols-3">
+
+          <!-- Card: Električne instalacije -->
+          <article class="card-anim card-anim-electric reveal relative rounded-2xl border border-white/10 bg-gradient-to-br from-ink-800/80 to-ink-900/80 overflow-hidden shadow-card">
+            <!-- Hover animation overlay -->
+            <div class="anim-layer" aria-hidden="true"></div>
+            <!-- Header strip -->
+            <div class="px-7 pt-7 pb-5 border-b border-white/10">
+              <div class="flex items-center gap-3">
+                <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-gold-400/10 ring-1 ring-gold-400/30">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" fill="currentColor" stroke="none"/>
+                  </svg>
+                </span>
+                <h3 class="font-display text-xl font-bold text-white">Električne instalacije</h3>
+              </div>
+              <p class="mt-2 text-sm text-steel-300">Radovi u stanovima, kućama i poslovnim objektima.</p>
+            </div>
+            <!-- Price rows -->
+            <ul class="px-7 py-5 space-y-0 divide-y divide-white/5">
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Ugradnja utičnice / prekidača</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">800</span> din</span>
+              </li>
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Zamena osigurača / table</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">3.000</span> din</span>
+              </li>
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Instalacija jedne sobe</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">15.000</span> din</span>
+              </li>
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Rekonstrukcija stana (50 m²)</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">80.000</span> din</span>
+              </li>
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Hitna intervencija / kvar</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">2.000</span> din</span>
+              </li>
+            </ul>
+            <div class="px-7 pb-7">
+              <a href="#kontakt" class="group inline-flex items-center gap-2 text-sm font-semibold text-gold-300 hover:text-gold-200">
+                Zatraži ponudu
+                <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card: Klima uređaji (highlighted) -->
+          <article class="card-anim card-anim-klima reveal relative rounded-2xl border border-gold-400/40 bg-gradient-to-br from-ink-700/90 to-ink-800/90 overflow-hidden shadow-card ring-1 ring-gold-400/20" style="transition-delay:80ms">
+            <!-- Hover animation overlay: snowfall -->
+            <div class="anim-layer" aria-hidden="true">
+              <span class="snow" style="left:6%;  --s:2px; --d:0s;    --dur:3.4s; --drift:6px"></span>
+              <span class="snow" style="left:13%; --s:3px; --d:1.2s;  --dur:2.6s; --drift:-4px"></span>
+              <span class="snow" style="left:21%; --s:2px; --d:0.4s;  --dur:3.6s; --drift:8px"></span>
+              <span class="snow" style="left:30%; --s:3px; --d:1.8s;  --dur:2.4s; --drift:-6px"></span>
+              <span class="snow" style="left:38%; --s:2px; --d:0.8s;  --dur:3.2s; --drift:4px"></span>
+              <span class="snow" style="left:47%; --s:3px; --d:2.0s;  --dur:2.8s; --drift:-3px"></span>
+              <span class="snow" style="left:54%; --s:2px; --d:0.6s;  --dur:3.4s; --drift:5px"></span>
+              <span class="snow" style="left:62%; --s:3px; --d:1.4s;  --dur:2.6s; --drift:-7px"></span>
+              <span class="snow" style="left:70%; --s:2px; --d:0.2s;  --dur:3.0s; --drift:6px"></span>
+              <span class="snow" style="left:78%; --s:3px; --d:1.6s;  --dur:2.4s; --drift:-5px"></span>
+              <span class="snow" style="left:86%; --s:2px; --d:0.9s;  --dur:3.2s; --drift:4px"></span>
+              <span class="snow" style="left:93%; --s:3px; --d:2.2s;  --dur:2.8s; --drift:-3px"></span>
+            </div>
+            <!-- Popular badge -->
+            <div class="absolute top-5 right-5">
+              <span class="inline-flex items-center rounded-full bg-gold-400/15 px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-gold-300 ring-1 ring-gold-400/30">
+                Najpopularnije
+              </span>
+            </div>
+            <!-- Glow -->
+            <div aria-hidden="true" class="absolute -bottom-10 -right-10 h-44 w-44 rounded-full bg-gold-400/15 blur-2xl"></div>
+            <!-- Header strip -->
+            <div class="px-7 pt-7 pb-5 border-b border-white/10">
+              <div class="flex items-center gap-3">
+                <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-gold-400/15 ring-1 ring-gold-400/40">
+                  <svg viewBox="0 0 80 80" class="h-5 w-5 text-gold-400" aria-hidden="true">
+                    <rect x="10" y="20" width="60" height="26" rx="6" fill="none" stroke="currentColor" stroke-width="5"/>
+                    <path d="M16 30 H 64 M16 36 H 64" stroke="currentColor" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+                  </svg>
+                </span>
+                <h3 class="font-display text-xl font-bold text-white">Klima uređaji</h3>
+              </div>
+              <p class="mt-2 text-sm text-steel-300">Ugradnja, servis i čišćenje svih brendova.</p>
+            </div>
+            <ul class="px-7 py-5 space-y-0 divide-y divide-white/5">
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Ugradnja 9.000 BTU</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">8.000</span> din</span>
+              </li>
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Ugradnja 12.000 BTU</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">10.000</span> din</span>
+              </li>
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Ugradnja 18.000 BTU</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">12.000</span> din</span>
+              </li>
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Servisiranje / čišćenje</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">3.500</span> din</span>
+              </li>
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Dopuna freona</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">4.000</span> din</span>
+              </li>
+            </ul>
+            <div class="px-7 pb-7">
+              <a href="#kontakt" class="group inline-flex items-center gap-2 text-sm font-semibold text-gold-300 hover:text-gold-200">
+                Zatraži ponudu
+                <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card: Video nadzor -->
+          <article class="card-anim card-anim-video reveal relative rounded-2xl border border-white/10 bg-gradient-to-br from-ink-800/80 to-ink-900/80 overflow-hidden shadow-card" style="transition-delay:160ms">
+            <!-- Hover animation overlay: camera focus -->
+            <div class="anim-layer" aria-hidden="true">
+              <span class="focus-bracket tl"></span>
+              <span class="focus-bracket tr"></span>
+              <span class="focus-bracket bl"></span>
+              <span class="focus-bracket br"></span>
+              <span class="focus-scanline"></span>
+            </div>
+            <div class="px-7 pt-7 pb-5 border-b border-white/10">
+              <div class="flex items-center gap-3">
+                <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-gold-400/10 ring-1 ring-gold-400/30">
+                  <svg viewBox="0 0 80 80" class="h-5 w-5 text-gold-400" aria-hidden="true">
+                    <rect x="14" y="28" width="38" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="5"/>
+                    <path d="M52 34 L 64 28 V 48 L 52 42 Z" fill="none" stroke="currentColor" stroke-width="5"/>
+                    <circle cx="22" cy="38" r="3.5" fill="currentColor"/>
+                  </svg>
+                </span>
+                <h3 class="font-display text-xl font-bold text-white">Video nadzor</h3>
+              </div>
+              <p class="mt-2 text-sm text-steel-300">Kompletni sistemi za kuće, dvorišta i lokale.</p>
+            </div>
+            <ul class="px-7 py-5 space-y-0 divide-y divide-white/5">
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Sistem 2 kamere (Full HD)</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">25.000</span> din</span>
+              </li>
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Sistem 4 kamere (Full HD)</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">45.000</span> din</span>
+              </li>
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Sistem 8 kamera (4MP)</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">85.000</span> din</span>
+              </li>
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Montaža po kameri</span>
+                <span class="shrink-0 text-base font-bold text-white tabular-nums">od <span class="text-gold-300">2.500</span> din</span>
+              </li>
+              <li class="flex items-center justify-between py-3.5 gap-4">
+                <span class="text-[15px] text-steel-100">Podešavanje mobilne aplikacije</span>
+                <span class="shrink-0 inline-flex items-center rounded-full bg-emerald-400/10 px-2.5 py-1 text-xs font-semibold text-emerald-300 ring-1 ring-emerald-400/25">Besplatno</span>
+              </li>
+            </ul>
+            <div class="px-7 pb-7">
+              <a href="#kontakt" class="group inline-flex items-center gap-2 text-sm font-semibold text-gold-300 hover:text-gold-200">
+                Zatraži ponudu
+                <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Disclaimer + CTA -->
+        <div class="mt-8 reveal flex flex-col md:flex-row items-start md:items-center gap-4 rounded-2xl border border-white/8 bg-white/3 px-6 py-4">
+          <svg viewBox="0 0 24 24" class="h-5 w-5 shrink-0 text-gold-300" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/>
+          </svg>
+          <p class="text-sm text-steel-300 flex-1">
+            Orijentacione cene (standardni pristup, bez demontaže). Za složenije radove — <strong class="text-steel-100">procena je besplatna</strong>.
+          </p>
+          <a href="tel:+381693901177"
+             class="shrink-0 inline-flex items-center gap-2 rounded-full bg-gold-400 px-5 py-2.5 text-sm font-bold text-ink-950 hover:bg-gold-300 transition-colors shadow-gold-glow">
+            <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+            </svg>
+            069 390 1177
+          </a>
+        </div>
+
+        <!-- Big CTA banner -->
+        <div class="reveal mt-10 relative overflow-hidden rounded-3xl border border-gold-400/30 bg-gradient-to-br from-ink-800 to-ink-900 p-8 sm:p-12">
+          <div aria-hidden="true" class="absolute -right-20 -bottom-20 h-72 w-72 rounded-full bg-gold-400/20 blur-3xl"></div>
+          <div class="relative grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-8">
+              <h3 class="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-white text-balance">
+                Spremni da krenemo? <span class="text-gold-400">Pozovite odmah.</span>
+              </h3>
+              <p class="mt-3 text-steel-200 max-w-2xl">
+                Besplatna procena — jasan plan i fiksna cena istog dana.
+              </p>
+            </div>
+            <div class="lg:col-span-4 flex flex-col sm:flex-row lg:justify-end gap-3">
+              <a href="tel:+381693901177" class="inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-6 py-3.5 font-bold text-ink-950 hover:bg-gold-300 transition-colors shadow-gold-glow">
+                <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+                </svg>
+                069 390 1177
+              </a>
+              <a href="viber://chat?number=%2B381693901177" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-6 py-3.5 font-semibold text-white hover:bg-white/10 transition-colors">
+                Viber poruka
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== KONTAKT / FORMA ============== -->
+    <section id="kontakt" class="relative py-20 lg:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12">
+
+        <div class="lg:col-span-5 reveal">
+          <span class="text-xs uppercase tracking-[0.22em] text-gold-300 font-semibold">Kontakt</span>
+          <h2 class="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white text-balance">
+            Recite šta vam treba — <span class="text-gold-400">javljamo se istog dana</span>.
+          </h2>
+          <p class="mt-4 text-lg text-steel-200 text-pretty">
+            Pozovite direktno ili pošaljite formular — odgovaramo u roku od nekoliko sati.
+          </p>
+
+          <ul class="mt-8 space-y-4">
+            <li>
+              <a href="tel:+381693901177" class="group flex items-start gap-4 rounded-xl p-4 -m-4 hover:bg-white/5 transition-colors">
+                <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold-400/10 ring-1 ring-gold-400/30 text-gold-400">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+                  </svg>
+                </span>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-steel-400">Telefon</p>
+                  <p class="font-display text-xl font-bold text-white group-hover:text-gold-300 transition-colors">069 390 1177</p>
+                  <p class="text-sm text-steel-300">Pozivi i Viber poruke</p>
+                </div>
+              </a>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold-400/10 ring-1 ring-gold-400/30 text-gold-400">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+              </span>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-steel-400">Područje delovanja</p>
+                <p class="font-semibold text-white">Kučevo, Požarevac, Petrovac i okolina</p>
+                <p class="text-sm text-steel-300">Braničevski okrug — celodnevna pokrivenost</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold-400/10 ring-1 ring-gold-400/30 text-gold-400">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+                </svg>
+              </span>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-steel-400">Radno vreme</p>
+                <p class="font-semibold text-white">Pon — Sub: 08:00 – 20:00</p>
+                <p class="text-sm text-steel-300">Hitne intervencije: 24/7</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="mt-10 rounded-2xl border border-white/10 bg-ink-800/60 p-6">
+            <p class="text-xs uppercase tracking-wider text-steel-400 mb-4">Mapa pokrivenosti</p>
+            <svg viewBox="0 0 360 200" class="w-full h-auto" role="img" aria-label="Skica područja delovanja u Braničevskom okrugu">
+              <defs>
+                <radialGradient id="cover" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#57A4D6" stop-opacity=".35"/>
+                  <stop offset="1" stop-color="#57A4D6" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <path d="M40 130 Q 80 60 160 70 T 320 90 Q 340 140 280 170 T 100 180 Q 30 170 40 130 Z"
+                    fill="#142036" stroke="#9BA8BF" stroke-opacity=".25"/>
+              <circle cx="180" cy="120" r="100" fill="url(#cover)"/>
+              <g>
+                <g transform="translate(120,110)">
+                  <circle r="14" fill="#57A4D6" fill-opacity=".15"/>
+                  <circle r="5" fill="#57A4D6"/>
+                  <text x="10" y="4" fill="#E6ECF5" font-size="11" font-family="Manrope, sans-serif" font-weight="600">Kučevo</text>
+                </g>
+                <g transform="translate(200,150)">
+                  <circle r="14" fill="#57A4D6" fill-opacity=".15"/>
+                  <circle r="5" fill="#57A4D6"/>
+                  <text x="10" y="4" fill="#E6ECF5" font-size="11" font-family="Manrope, sans-serif" font-weight="600">Požarevac</text>
+                </g>
+                <g transform="translate(240,90)">
+                  <circle r="14" fill="#57A4D6" fill-opacity=".15"/>
+                  <circle r="5" fill="#57A4D6"/>
+                  <text x="10" y="4" fill="#E6ECF5" font-size="11" font-family="Manrope, sans-serif" font-weight="600">Petrovac</text>
+                </g>
+              </g>
+              <g stroke="#57A4D6" stroke-opacity=".5" stroke-dasharray="3 4" fill="none">
+                <path d="M120 110 L 200 150"/>
+                <path d="M200 150 L 240 90"/>
+                <path d="M120 110 L 240 90"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 reveal" style="transition-delay:120ms">
+          <div class="relative rounded-3xl border border-white/10 bg-gradient-to-br from-ink-800/90 to-ink-900/90 p-6 sm:p-10 shadow-card">
+            <div aria-hidden="true" class="absolute -top-10 -left-10 h-48 w-48 rounded-full bg-gold-400/10 blur-3xl"></div>
+
+            <h3 class="relative font-display text-2xl sm:text-3xl font-bold text-white">Pošaljite upit</h3>
+            <p class="relative mt-2 text-steel-300 text-sm">Polja označena <span class="text-gold-400">*</span> su obavezna. Vaši podaci se koriste isključivo za odgovor na upit.</p>
+
+            <form id="contactForm" class="relative mt-8 grid gap-5" novalidate>
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div class="field">
+                  <label for="ime" class="block text-sm font-medium text-steel-100 mb-2">Ime i prezime <span class="text-gold-400">*</span></label>
+                  <input id="ime" name="ime" type="text" autocomplete="name" required minlength="2"
+                         class="w-full rounded-xl px-4 py-3 text-base placeholder:text-steel-400"
+                         placeholder="Npr. Marko Marković" />
+                  <p class="err mt-1.5 text-xs text-red-400" role="alert">Unesite ime i prezime (najmanje 2 karaktera).</p>
+                </div>
+                <div class="field">
+                  <label for="telefon" class="block text-sm font-medium text-steel-100 mb-2">Telefon <span class="text-gold-400">*</span></label>
+                  <input id="telefon" name="telefon" type="tel" autocomplete="tel" required pattern="^[0-9 +()/-]{6,20}$"
+                         inputmode="tel"
+                         class="w-full rounded-xl px-4 py-3 text-base placeholder:text-steel-400"
+                         placeholder="06X / XXX-XXXX" />
+                  <p class="err mt-1.5 text-xs text-red-400" role="alert">Unesite ispravan broj telefona.</p>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div class="field">
+                  <label for="email" class="block text-sm font-medium text-steel-100 mb-2">E-mail <span class="text-steel-400 font-normal">(opciono)</span></label>
+                  <input id="email" name="email" type="email" autocomplete="email"
+                         class="w-full rounded-xl px-4 py-3 text-base placeholder:text-steel-400"
+                         placeholder="vasa.adresa@primer.rs" />
+                  <p class="err mt-1.5 text-xs text-red-400" role="alert">Unesite ispravnu e-mail adresu.</p>
+                </div>
+                <div class="field">
+                  <label for="usluga" class="block text-sm font-medium text-steel-100 mb-2">Usluga <span class="text-gold-400">*</span></label>
+                  <div class="relative">
+                    <select id="usluga" name="usluga" required
+                            class="w-full appearance-none rounded-xl px-4 py-3 text-base pr-10">
+                      <option value="" disabled selected>Izaberite uslugu…</option>
+                      <option value="instalacije">Električne instalacije</option>
+                      <option value="klima">Klima uređaji</option>
+                      <option value="nadzor">Video nadzor</option>
+                      <option value="drugo">Drugo / kombinovano</option>
+                    </select>
+                    <svg viewBox="0 0 24 24" class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 h-4 w-4 text-steel-300" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m6 9 6 6 6-6"/>
+                    </svg>
+                  </div>
+                  <p class="err mt-1.5 text-xs text-red-400" role="alert">Izaberite vrstu usluge.</p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="grad" class="block text-sm font-medium text-steel-100 mb-2">Mesto / grad</label>
+                <input id="grad" name="grad" type="text" autocomplete="address-level2"
+                       class="w-full rounded-xl px-4 py-3 text-base placeholder:text-steel-400"
+                       placeholder="Npr. Kučevo, Požarevac, Petrovac…" />
+              </div>
+
+              <div class="field">
+                <label for="poruka" class="block text-sm font-medium text-steel-100 mb-2">Opis posla <span class="text-gold-400">*</span></label>
+                <textarea id="poruka" name="poruka" rows="4" required minlength="10"
+                          class="w-full rounded-xl px-4 py-3 text-base placeholder:text-steel-400 resize-y"
+                          placeholder="Ukratko opišite šta vam treba — koliko utičnica, koja je kvadratura prostora, gde želite kamere, itd."></textarea>
+                <p class="err mt-1.5 text-xs text-red-400" role="alert">Opis treba da ima najmanje 10 karaktera.</p>
+              </div>
+
+              <label class="flex items-start gap-3 text-sm text-steel-300 select-none cursor-pointer">
+                <input id="saglasnost" name="saglasnost" type="checkbox" required class="mt-0.5 h-5 w-5 rounded border-white/15 bg-white/5 text-gold-400 focus:ring-2 focus:ring-gold-400 focus:ring-offset-0"/>
+                <span>Saglasnost da se podaci koriste isključivo radi odgovora na upit. <span class="text-gold-400">*</span></span>
+              </label>
+
+              <p id="formStatus" role="status" aria-live="polite" class="text-sm min-h-[1.25rem]"></p>
+
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                <button type="submit" id="submitBtn"
+                        class="inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-7 py-3.5 font-bold text-ink-950 hover:bg-gold-300 active:bg-gold-500 transition-colors shadow-gold-glow disabled:opacity-60 disabled:cursor-not-allowed">
+                  <span id="submitLabel">Pošalji upit</span>
+                  <svg id="submitSpinner" class="hidden h-4 w-4 animate-spin" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-opacity=".25" stroke-width="3"/>
+                    <path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                  <svg id="submitCheck" class="hidden h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5"/>
+                  </svg>
+                </button>
+                <a href="tel:+381693901177"
+                   class="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-6 py-3.5 font-semibold text-white hover:bg-white/10 transition-colors">
+                  Ili pozovi: 069 390 1177
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="relative border-t border-white/5 bg-ink-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid gap-10 md:grid-cols-12">
+      <div class="md:col-span-5">
+        <div class="flex items-center gap-3">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-ink-700 to-ink-900 ring-1 ring-white/10">
+            <svg viewBox="0 0 24 24" class="h-5 w-5 text-gold-400" fill="currentColor" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+          </span>
+          <div class="leading-tight">
+            <p class="text-base font-extrabold text-white">Elektro M-Tek</p>
+            <p class="text-[11px] uppercase tracking-[0.18em] text-gold-300">Milan Terzić, vlasnik</p>
+          </div>
+        </div>
+        <p class="mt-4 text-sm text-steel-300 max-w-sm leading-relaxed">
+          Električne instalacije, klima uređaji i video nadzor za domove, lokale i firme u Braničevskom okrugu.
+        </p>
+      </div>
+
+      <div class="md:col-span-3">
+        <p class="text-xs uppercase tracking-wider text-steel-400 font-semibold">Usluge</p>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li><a href="#usluge" class="text-steel-200 hover:text-white">Električne instalacije</a></li>
+          <li><a href="#usluge" class="text-steel-200 hover:text-white">Klima uređaji</a></li>
+          <li><a href="#usluge" class="text-steel-200 hover:text-white">Video nadzor</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-4">
+        <p class="text-xs uppercase tracking-wider text-steel-400 font-semibold">Kontakt</p>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li>
+            <a href="tel:+381693901177" class="inline-flex items-center gap-2 text-white font-bold hover:text-gold-300">
+              <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+              069 390 1177
+            </a>
+          </li>
+          <li class="text-steel-300">Kučevo, Požarevac, Petrovac i okolina</li>
+          <li class="text-steel-300">Pon — Sub: 08:00 – 20:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-white/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-steel-400">
+        <p>© <span id="year"></span> Elektro M-Tek · Milan Terzić. Sva prava zadržana.</p>
+        <p>Izrađeno sa pažnjom za detalje · Kučevo, Srbija</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating call FAB (mobile) -->
+  <a href="tel:+381693901177"
+     class="lg:hidden fixed bottom-5 right-5 z-30 inline-flex h-14 w-14 items-center justify-center rounded-full bg-gold-400 text-ink-950 shadow-gold-glow active:scale-95 transition-transform"
+     aria-label="Brzi poziv: 069 390 1177">
+    <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+    </svg>
+    <span class="sr-only">Pozovi 069 390 1177</span>
+  </a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const navToggle = document.getElementById('navToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    navToggle.addEventListener('click', () => {
+      const willOpen = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      navToggle.setAttribute('aria-expanded', String(willOpen));
+    });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    const form = document.getElementById('contactForm');
+    const status = document.getElementById('formStatus');
+    const btn = document.getElementById('submitBtn');
+    const lbl = document.getElementById('submitLabel');
+    const spn = document.getElementById('submitSpinner');
+    const chk = document.getElementById('submitCheck');
+
+    function fieldOf(input){ return input.closest('.field'); }
+
+    function validateInput(input){
+      const wrap = fieldOf(input);
+      if(!wrap) return true;
+      let valid = input.checkValidity();
+      if(input.id === 'telefon' && valid){
+        const digits = (input.value.match(/\d/g) || []).length;
+        if(digits < 6) valid = false;
+      }
+      wrap.classList.toggle('invalid', !valid);
+      return valid;
+    }
+
+    form.querySelectorAll('input, textarea, select').forEach(el => {
+      el.addEventListener('blur', () => validateInput(el));
+      el.addEventListener('input', () => {
+        if(fieldOf(el)?.classList.contains('invalid')) validateInput(el);
+      });
+    });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let firstInvalid = null;
+      form.querySelectorAll('input, textarea, select').forEach(el => {
+        const ok = validateInput(el);
+        if(!ok && !firstInvalid) firstInvalid = el;
+      });
+      const consent = document.getElementById('saglasnost');
+      if(!consent.checked && !firstInvalid) firstInvalid = consent;
+
+      if(firstInvalid){
+        firstInvalid.focus({preventScroll:false});
+        status.textContent = !consent.checked
+          ? 'Molimo potvrdite saglasnost za obradu podataka.'
+          : 'Proverite označena polja i pokušajte ponovo.';
+        status.className = 'text-sm min-h-[1.25rem] text-red-400';
+        return;
+      }
+
+      btn.disabled = true;
+      lbl.textContent = 'Slanje…';
+      spn.classList.remove('hidden');
+      status.textContent = '';
+
+      setTimeout(() => {
+        spn.classList.add('hidden');
+        chk.classList.remove('hidden');
+        lbl.textContent = 'Poslato!';
+        status.textContent = 'Hvala! Vaš upit je primljen — javljamo se u toku radnog dana. Za hitne slučajeve pozovite 069 390 1177.';
+        status.className = 'text-sm min-h-[1.25rem] text-emerald-400';
+        form.reset();
+        form.querySelectorAll('.field.invalid').forEach(f => f.classList.remove('invalid'));
+
+        setTimeout(() => {
+          btn.disabled = false;
+          chk.classList.add('hidden');
+          lbl.textContent = 'Pošalji upit';
+        }, 2400);
+      }, 1100);
+    });
+  </script>
+</body>
+</html>
